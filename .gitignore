@@ -1,0 +1,27 @@
+# Dependencies 
+node_modules/ 
+
+# Playwright Output
+playwright-report/
+test-results/ 
+blob-report/
+
+# Authentication State & Credentials 
+playwright/.auth/
+
+#Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Debug Logs 
+npm-debug.log* 
+
+# IDE settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
